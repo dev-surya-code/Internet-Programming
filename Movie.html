@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Movie Booking</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f2f2f2;
+      text-align: center;
+      padding: 30px;
+    }
+
+    h1 {
+      color: #333;
+    }
+
+    .movies-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      margin-top: 30px;
+    }
+
+    .movie-card {
+      background-color: white;
+      width: 250px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+
+    .movie-card:hover {
+      transform: scale(1.05);
+    }
+
+    .movie-poster {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+    }
+
+    .movie-details {
+      padding: 15px;
+    }
+
+    .movie-details h3 {
+      margin: 0 0 10px;
+    }
+
+    .movie-details p {
+      font-size: 14px;
+      color: #666;
+    }
+
+    .book-btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 20px;
+      background-color: #ff4d4d;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background-color 0.3s;
+    }
+
+    .book-btn:hover {
+      background-color: #e60000;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🎬 Now Showing</h1>
+
+  <div class="movies-container">
+    <!-- Movie 1 -->
+    <div class="movie-card">
+      <img src="images/jurassic world.jpg" alt="jurassic world"class="movie-poster">
+      <div class="movie-details">
+        <h3>Jurassic world</h3>
+        <p>Action | 2h 10m</p>
+        <a href="confirm.html" class="book-btn">Book Now</a>
+      </div>
+    </div>
+
+    <!-- Movie 2 -->
+    <div class="movie-card">
+      <img src="images/Superman.jpg"alt="Superman"class="movie-poster">
+      <div class="movie-details">
+        <h3> Superman</h3>
+        <p>Comedy | 1h 45m</p>
+        <a href="confirm.html" class="book-btn">Book Now</a>
+      </div>
+    </div>
+
+    <!-- Movie 3 -->
+    <div class="movie-card">
+      <img src="images/The Fantastic Four.jpg"alt="The Fantastic Four"class="movie-poster">
+      <div class="movie-details">
+        <h3> The Fantastic Four </h3>
+        <p>Drama | 2h 20m</p>
+        <a href="confirm.html" class="book-btn">Book Now</a>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
